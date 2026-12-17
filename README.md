@@ -1,10 +1,5 @@
-# My Project
 
-## Description
-This is my first IBM LLM agent project.
-
-
-
-## Technologies Used
+Agentic AI Agent for Mental health awareness
+Technologies Used
 IBM Langflow and RAG
 
